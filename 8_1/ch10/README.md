@@ -9,7 +9,7 @@
 
 [Ruby on Rails チュートリアル](https://railstutorial.jp/)内にある
 ソースコードはMITライセンスとBeerwareライセンスのもとで公開されています。
-詳細は [LICENSE.md](LICENSE.md) をご覧ください。
+詳細は [LICENSE](LICENSE) をご覧ください。
 
 ## 使い方
 
@@ -17,7 +17,7 @@
 
 フォークしたリポジトリで、「Code」から「Codespaces」タブに移動し、
 「Create codespace on main」をクリックすると環境構築がスタートします。
-Railsサーバーが立ち上がり、シンプルブラウザが表示されるまでしばらくお待ちください。
+Railsサーバーが立ち上がり、ブラウザの新しいタブが開くまでしばらくお待ちください。
 
 次に、データベースへのマイグレーションを実行します。
 

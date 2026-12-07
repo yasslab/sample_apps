@@ -44,7 +44,7 @@ group :test do
 end
 
 group :production do
-  gem 'mailgun-ruby', "1.3.10"
+  gem 'mailgun-ruby',  '1.3.10'
 end
 
 # Windows ではタイムゾーン情報用の tzinfo-data gem を含める必要があります
