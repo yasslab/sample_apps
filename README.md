@@ -50,9 +50,10 @@ Sample App の開発途中でエラーの原因がどうしても分からない
 <br>
 
 ## :white_check_mark: 動作環境と注意事項
-**本リポジトリにあるサンプルコードは、[Railsチュートリアル用にカスタマイズしたGitHub Codespaces](https://github.com/yasslab/codespaces-railstutorial) 上でのみ動作確認しています。**
+**本リポジトリにあるサンプルコードは、[Railsチュートリアル用にカスタマイズしたGitHub Codespaces](https://github.com/yasslab/codespaces-railstutorial-v8) 上でのみ動作確認しています。**
 
-- :octocat: [GitHub - yasslab/codespaces-railstutorial](https://github.com/yasslab/codespaces-railstutorial)
+- :octocat: [GitHub - yasslab/codespaces-railstutorial-v8](https://github.com/yasslab/codespaces-railstutorial-v8) (第8版対応)
+- :octocat: [GitHub - yasslab/codespaces-railstutorial](https://github.com/yasslab/codespaces-railstutorial) (第7版対応)
 - :mortar_board: [Railsチュートリアル - 開発環境（GitHub Codespaces）](https://railstutorial.jp/chapters/beginning#sec-development_environment)
 - :mortar_board: [Railsチュートリアル - 困ったときのヒント集（ヘルプ）](https://railstutorial.jp/help)
 
