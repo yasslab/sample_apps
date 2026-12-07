@@ -18,6 +18,8 @@ Sample App の開発途中でエラーの原因がどうしても分からない
 
 対応しているRailsのバージョン毎にディレクトリを分けております。具体的な対応関係は次のとおりです。
 
+- [Rails 8.1 対応](https://github.com/yasslab/sample_apps/tree/main/8_1) (第8版)
+- [Rails 8.0 対応](https://github.com/yasslab/sample_apps/tree/main/8_0) (第8版)
 - [Rails 7.0 対応](https://github.com/yasslab/sample_apps/tree/main/7_0) (第7版)
 - [Rails 6.1 対応](https://github.com/yasslab/sample_apps/tree/main/6_1) (第6版)
 - [Rails 6.0 対応](https://github.com/yasslab/sample_apps/tree/main/6_0) (第6版)
@@ -48,9 +50,10 @@ Sample App の開発途中でエラーの原因がどうしても分からない
 <br>
 
 ## :white_check_mark: 動作環境と注意事項
-**本リポジトリにあるサンプルコードは、[Railsチュートリアル用にカスタマイズしたGitHub Codespaces](https://github.com/yasslab/codespaces-railstutorial) 上でのみ動作確認しています。**
+**本リポジトリにあるサンプルコードは、[Railsチュートリアル用にカスタマイズしたGitHub Codespaces](https://github.com/yasslab/codespaces-railstutorial-v8) 上でのみ動作確認しています。**
 
-- :octocat: [GitHub - yasslab/codespaces-railstutorial](https://github.com/yasslab/codespaces-railstutorial)
+- :octocat: [GitHub - yasslab/codespaces-railstutorial-v8](https://github.com/yasslab/codespaces-railstutorial-v8) (第8版対応)
+- :octocat: [GitHub - yasslab/codespaces-railstutorial](https://github.com/yasslab/codespaces-railstutorial) (第7版対応)
 - :mortar_board: [Railsチュートリアル - 開発環境（GitHub Codespaces）](https://railstutorial.jp/chapters/beginning#sec-development_environment)
 - :mortar_board: [Railsチュートリアル - 困ったときのヒント集（ヘルプ）](https://railstutorial.jp/help)
 
