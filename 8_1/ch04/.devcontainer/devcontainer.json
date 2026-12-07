@@ -96,8 +96,7 @@
   "portsAttributes": {
     "3000": {
       "label": "Application",
-      "onAutoForward": "openPreview"
+      "onAutoForward": "openBrowserOnce"
     }
-  },
-  "forwardPorts": [3000]
+  }
 }

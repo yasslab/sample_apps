@@ -83,4 +83,8 @@ Rails.application.configure do
   config.hosts << pf_host
 
   config.action_cable.allowed_request_origins = ["https://#{pf_host}"]
+
+  # Codespaces forwards requests through a proxy, so they don't come from localhost.
+  # Silence the "Cannot render console from ..." log message for those requests.
+  config.web_console.whiny_requests = false if ENV['CODESPACES']
 end

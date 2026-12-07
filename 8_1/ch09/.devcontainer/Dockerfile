@@ -1,4 +1,4 @@
-FROM rubylang/ruby:3.2.11-dev-jammy
+FROM rubylang/ruby:3.4.13-dev-jammy
 
 ARG USERNAME=vscode
 ARG USER_UID=1000
@@ -24,7 +24,7 @@ RUN apt-get update \
   && rm -rf /var/lib/apt/lists/*
 
 ENV BUNDLE_PATH=/home/${USERNAME}/.bundle
-ENV GEM_HOME=${BUNDLE_PATH}/ruby/3.2.0
+ENV GEM_HOME=${BUNDLE_PATH}/ruby/3.4.0
 ENV GEM_PATH=${GEM_HOME}
 ENV PATH=${GEM_HOME}/bin:${PATH}
 
